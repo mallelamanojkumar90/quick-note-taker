@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Note Taker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📝 Quick Notes</h1>
+      <div class="stats">
+        <span id="note-count">0 notes</span>
+      </div>
+    </header>
+
+    <div class="input-section">
+      <div class="input-header">
+        <input type="text" id="note-title" placeholder="Note title (optional)...">
+        <button id="grab-url-btn" title="Add current page URL">🔗</button>
+      </div>
+      <textarea id="note-content" placeholder="Type your note here...
+
+Tip: Use Ctrl+Enter to save quickly"></textarea>
+      <div class="tags-input">
+        <input type="text" id="note-tags" placeholder="Add tags: work, idea, todo...">
+      </div>
+      <button id="save-btn" class="primary-btn">
+        <span>💾 Save Note</span>
+      </button>
+    </div>
+
+    <div class="filters">
+      <input type="text" id="search-input" placeholder="🔍 Search notes...">
+      <select id="sort-select">
+        <option value="newest">Newest First</option>
+        <option value="oldest">Oldest First</option>
+        <option value="alphabetical">Alphabetical</option>
+      </select>
+    </div>
+
+    <div id="notes-list" class="notes-list">
+      <!-- Notes will be rendered here -->
+    </div>
+
+    <div class="empty-state" id="empty-state">
+      <div class="empty-icon">📝</div>
+      <p>No notes yet!</p>
+      <p class="empty-hint">Click on any webpage and capture your first idea.</p>
+    </div>
+
+    <footer>
+      <button id="export-btn" class="secondary-btn">📥 Export</button>
+      <button id="clear-all-btn" class="danger-btn">🗑️ Clear All</button>
+    </footer>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
